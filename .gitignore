@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+password_log.txt
+tempCodeRunnerFile.py
+Password_Strength_Analyzer_Documentation.pdf
+.vscode/
