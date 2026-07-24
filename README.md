@@ -102,6 +102,10 @@ Password-Strength-Analyzer
 └── README.md
 ```
 
+## Screenshot
+
+![Password Strength Analyzer](images/screenshot.png)
+
 ---
 
 ##  Author
